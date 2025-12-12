@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="ĐĂNG KÝ THẺ TẠM SINH VIÊN"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/fpt_orange"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp" />
+
+    <TextView
+        android:id="@+id/tv_label_student_id"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="52dp"
+        android:text="Mã Sinh Viên"
+        android:textColor="?android:attr/textColorSecondary"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title" />
+
+    <EditText
+        android:id="@+id/et_student_id"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="VD: PC09123"
+        android:inputType="textCapCharacters"
+        android:padding="12dp"
+        android:textColor="?attr/colorOnSurface"
+        android:background="@drawable/edit_text_background"
+        app:layout_constraintTop_toBottomOf="@id/tv_label_student_id"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tv_label_full_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Họ và Tên"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorSecondary" app:layout_constraintTop_toBottomOf="@id/et_student_id"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/et_full_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="VD:Nguyễn Văn A"
+        android:inputType="textCapWords"
+        android:padding="12dp"
+        android:textColor="?attr/colorOnSurface"
+        android:background="@drawable/edit_text_background"
+        app:layout_constraintTop_toBottomOf="@id/tv_label_full_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tv_label_email"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Email (Không bắt buộc)"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorSecondary" app:layout_constraintTop_toBottomOf="@id/et_full_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Nhập email của bạn"
+        android:inputType="textEmailAddress"
+        android:padding="12dp"
+        android:textColor="?attr/colorOnSurface"
+        android:background="@drawable/edit_text_background"
+        app:layout_constraintTop_toBottomOf="@id/tv_label_email"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tv_credit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Ứng dụng được tạo bởi: Mod2090"
+        android:textSize="14sp"
+        android:textColor="?android:attr/textColorSecondary" android:gravity="center"
+        app:layout_constraintBottom_toTopOf="@id/btn_get_card"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_get_card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="NHẬN THẺ"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/fpt_orange"
+        android:padding="14dp"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="32dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
